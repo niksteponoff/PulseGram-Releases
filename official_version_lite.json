@@ -1,0 +1,10 @@
+{
+  "channel": "lite",
+  "real_apk_version_code": 200019,
+  "version_code": 200019,
+  "version_name": "2.0.0",
+  "apk_url": "https://github.com/niksteponoff/PulseGram-Releases/releases/download/lite-v2.0.0/PulseGram-2.0.0-200019-Lite-arm64-v8a.apk",
+  "size": 47929157,
+  "sha256": "135343d20917ac7392d3ce2b5f5f2775b7e9dfbd63bb13c384bc45a870906a61",
+  "changelog": "PulseGram 2.0.0 на основе Telegram 13.4.6."
+}
